@@ -1,1 +1,17 @@
 /* Comment*/
+/* Cascading Style Sheet*/
+
+body {
+    background-color: powderblue;
+    font-family: Arial, Helvetica, monospace;
+}
+h1 {
+    color: rgb(45, 22, 197);
+    font-size: 300%;
+}
+box {
+    text-align:center;
+}
+#header {
+    text-align:center;
+}
