@@ -22,8 +22,8 @@ body {font-family: Arial, Helvetica, sans-serif;}
   display: grid;
   grid-template-areas:
     "header header"
-    "content content"
-    "content content"
+    "result result"
+    "controls controls"
     "footer footer";
   grid-template-columns: 1fr 1fr;
 }
@@ -43,14 +43,22 @@ body {font-family: Arial, Helvetica, sans-serif;}
 
 /* Style the content */
 article {
-  grid-area: content;
   background-color: #f1f1f1;
   padding: 15px;
+}
+
+.result {
+  grid-area: result;
+}
+
+.controls {
+  grid-area: controls;
 }
 
 article h2 {
   font-size: 2rem;
 }
+
 
 /* Style the footer */
 footer {
@@ -62,16 +70,4 @@ footer {
   background-color: #e3e3e3;
   border-radius: 16px;
   border: 2px solid #7f7f7f;
-}
-
-/* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
-@media (max-width: 600px) {
-  .container {
-  grid-template-areas:
-    "header header"
-    "menu menu"
-    "content content"
-    "content content"
-    "footer footer";
-    }
 }

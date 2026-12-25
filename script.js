@@ -3,6 +3,11 @@ function display() {
     let lowerInput = document.getElementById("lower_limit").value;  // To get the lower limit
     let upperInput = document.getElementById("upper_limit").value;  // To get the upper limit
 
+    if (lowerInput === "" | upperInput === "") {
+        alert("Du må fylle inn begge feltene!");
+        return;
+    }
+
     let lower = Number(lowerInput);
     let upper = Number(upperInput);
 
