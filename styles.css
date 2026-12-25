@@ -7,11 +7,68 @@ body {
 }
 h1 {
     color: rgb(45, 22, 197);
-    font-size: 300%;
+    font-size: 200%;
 }
 box {
     text-align:center;
 }
 #header {
     text-align:center;
+}
+
+* {box-sizing: border-box;}
+body {font-family: Arial, Helvetica, sans-serif;}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "content content"
+    "footer footer";
+  grid-template-columns: 1fr 1fr;
+}
+
+/* header */
+.container header {
+  grid-area: header;
+  background-color: #666;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.container header h1 {
+  font-size: 5vw;
+}
+
+
+/* Style the content */
+article {
+  grid-area: content;
+  background-color: #f1f1f1;
+  padding: 15px;
+}
+
+article h2 {
+  font-size: 2rem;
+}
+
+/* Style the footer */
+footer {
+  grid-area: footer;
+  background-color: #888;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .container {
+  grid-template-areas:
+    "header header"
+    "menu menu"
+    "content content"    
+    "footer footer";
+    }
 }
