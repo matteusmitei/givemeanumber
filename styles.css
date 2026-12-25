@@ -2,7 +2,7 @@
 /* Cascading Style Sheet*/
 
 body {
-    background-color: powderblue;
+    background-color: white;
     font-family: Arial, Helvetica, monospace;
 }
 h1 {
@@ -31,10 +31,14 @@ body {font-family: Arial, Helvetica, sans-serif;}
 /* header */
 .container header {
   grid-area: header;
-  background-color: #666;
+
   padding: 20px;
   text-align: center;
   color: white;
+  background-color: #e3e3e3;
+  border-radius: 16px;
+  border: 2px solid #7f7f7f;
+
 }
 
 .container header h1 {
@@ -68,7 +72,7 @@ footer {
   grid-template-areas:
     "header header"
     "menu menu"
-    "content content"    
+    "content content"
     "footer footer";
     }
 }
