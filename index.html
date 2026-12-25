@@ -11,7 +11,7 @@
     <meta name="description" content="Random number generator">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Random number generator</title> <!-- For browser's title bar or in the page's tab  -->
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </head>
 <body> <!-- For content displayed in the browser -->
 
@@ -21,7 +21,7 @@
 
 <article>
     <h2>Here is your number:</h2>
-    <h2>22</h2>
+    <h2 id="result">22</h2>
 </article>
   
 <article>
@@ -32,7 +32,9 @@
   <input type="number" id="upper_limit" name="upper_limit">
 
 </form>
-    <button title="Trykk her for å generere et nytt tall.">Nytt taLLll</button>
+    <button onclick="display()" title="Trykk her for å generere et nytt tall.">
+    Nytt taLLll
+    </button>
 </article>
 
 <footer><p> 2026 - Matteus</p></footer>
