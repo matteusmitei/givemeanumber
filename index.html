@@ -1,4 +1,4 @@
-<!-- Comment -->
+<!-- Comment for html -->
  <!-- HyperText MarkupLanguage -->
 <!DOCTYPE html> <!-- Decalaration for HTML5 -->
 <html lang="no">  <!-- For language an country -->
@@ -11,17 +11,27 @@
     <meta name="description" content="Random number generator">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Random number generator</title> <!-- For browser's title bar or in the page's tab  -->
+<script src="script.js"></script>
 </head>
 <body> <!-- For content displayed in the browser -->
 
 <div class="container">
 
 <header><h1> Gi meg et tall!</h1></header>
+
+<article>
+    <h2>Here is your number:</h2>
+    <h2>22</h2>
+</article>
   
 <article>
-    <h2 >22</h2>
-    <p>Fra xy</p>
-    <p>Til xx</p>
+    <form>
+  <label for="lower_limit">Lower limit: </label><br>
+  <input type="number" id="lower_limit" name="lower_limit"><br>
+  <label for="upper_limit">Upper limit: </label><br>
+  <input type="number" id="upper_limit" name="upper_limit">
+
+</form>
     <button title="Trykk her for å generere et nytt tall.">Nytt taLLll</button>
 </article>
 
